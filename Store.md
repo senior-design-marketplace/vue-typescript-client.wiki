@@ -1,0 +1,10 @@
+# Basics
+The store is a place that we store any information that we need to save in state. The store file can be found at [src/store/index.js](../blob/master/src/store/index.js). To make this functional, we leverage [vuex](https://vuex.vuejs.org/), [vuex-persistedstate](https://github.com/robinvdvleuten/vuex-persistedstate), and [secure-ls](https://github.com/softvar/secure-ls). This combination allows us to store encrypted data in the users' browser's localStorage. Initially, we used cookies to accomplish this instead of localStorage, but it was found to be unreliable and would reset data on occasion. As a disclaimer, the values saved in the store do not always reflect what is stored in the back end. On page change, the store calls the back end to update its information.  
+
+I HIGHLY RECOMMEND you install [Vue.js devtools](https://github.com/vuejs/vue-devtools) to see what is in the store when developing anything in Vue.js.
+![](https://i.imgur.com/LLRQCwi.png)
+# Getting information from the store
+From anywhere within components, you can use `this.$store.state.VARIABLEHERE` to pull that information from the store. For example, using `this.$store.state.userDetails.firstName` will return the first name of the logged in user.
+In addition to this there are also getter methods for certain commonly used methods. For example, you can use `this.$store.getters.isLoggedIn;` to get whether the current user is authenticated.
+# Setting information into then store
+To change information in the store, you need to commit information to it. We do this like so: `this.$store.commit('toggleDarkMode');` This calls the method that toggles dark mode. Some methods are more advanced in order to reduce the amount of duplicated code. For example, to update the user details object, we would do something like this: `this.$store.commit('updateUserDetail', {detail: 'bio', value: "Howdy!"});`. This would update the bio saved in the store.
