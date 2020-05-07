@@ -1,6 +1,7 @@
 # Welcome to the Marqetplace Vue Frontend Wiki!
 ![](https://github.com/senior-design-marketplace/vue-typescript-client/blob/master/public/assets/header.jpg)
 ## Pages
+* [Home](../wiki)
 * [Router](../wiki/Router)
 * [Store](../wiki/Store)
 * [API Calls](../wiki/API-Calls)
