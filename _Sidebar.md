@@ -1,7 +1,7 @@
 ## Pages
-* [Router](../Router)
-* [Store](../Store)
-* [API Calls](../API-Calls)
+* [Router](../wiki/Router)
+* [Store](../wiki/Store)
+* [API Calls](../wiki/API-Calls)
 * Components
   * TODO
 * Views
