@@ -1,6 +1,6 @@
 # Basics
 The web app is a single page application that utilizes vue router. The header is a static component that sits above a dynamic router view. More info about vue router can be found [here](https://router.vuejs.org/). 
-![](https://imgur.com/a/a1rDJL9)
+![](https://i.imgur.com/iUEHc1Z.png)
 # Router.ts
 The [router.ts](../blob/master/src/router.ts) file allows for content to be exchanged within the singular page.  
 A general rundown of the structure of this file is as follows:  
