@@ -2,10 +2,10 @@
 The [dashboard](../blob/master/src/views/Dashboard.vue) is the main place for authenticated user to see relevant information about their projects, applications, invites, and notifications. This view is not visible to unauthenticated users. 
 
 Contains the following views:  
-* MyProjects
-* Applications
-* Invites
-* Inbox
+* [My Projects](../wiki/My-Projects-View)
+* [Applications](../wiki/Applications-View)
+* [Invites](../wiki/Invites-View)
+* [Inbox](../wiki/Inbox-View)
 
 ![](https://i.imgur.com/d85HfYm.png)
 
