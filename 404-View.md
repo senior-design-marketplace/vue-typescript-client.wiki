@@ -1,0 +1,2 @@
+This is a simple 404 page that is used if the user goes to a page that does not exist. It can be found [here](../blob/master/src/views/404.vue). The [router](../wiki/Router) simply uses a wildcard route if the provided route is not found.  
+![](https://i.imgur.com/inwSBfw.png)  
