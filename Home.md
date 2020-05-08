@@ -8,6 +8,8 @@
 Components  
 * TODO  
 Views
+* [404](../wiki/404-View)
+* [About](../wiki/About-View)
 * [Dashboard](../wiki/Dashboard-View)
   * [My Projects](../wiki/My-Projects-View)
   * [Applications](../wiki/Applications-View)
