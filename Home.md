@@ -9,6 +9,10 @@
   * TODO
 * Views
   * [Dashboard](../wiki/Dashboard-View)
+    * [My Projects](../wiki/My-Projects-View)
+    * [Applications](../wiki/Applications-View)
+    * [Invites](../wiki/Invites-View)
+    * [Inbox](../wiki/Inbox-View)
 ## Workflow, Continuous Integration, and Deployment
 ### Running locally
 1. `git clone` the repo locally.
