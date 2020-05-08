@@ -8,7 +8,7 @@ Contains the following components:
 ![](https://i.imgur.com/zhtRlQn.png)  
 
 # Toolbar
-The view has a toolbar at the top of the page that shows/hides the lists of applications. Both can be selected at the same time, but a list only appears if it is not empty. By default, the toolbar only shows the section that has more applications contained in it.  
+The view has a toolbar at the top of the page that shows/hides the lists of applications. Both can be selected at the same time, but a list only appears if it is not empty. By default, the toolbar only shows the section that has more applications contained in it. The amount of applications in each category is displayed as a badge on its corresponding button.    
 
 ![](https://i.imgur.com/OpPY1lt.png)  
 * Crown - applications that need to responded to by the user
