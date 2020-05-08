@@ -6,4 +6,4 @@
 * Components
   * TODO
 * Views
-  * [Dashboard](../wiki/Dashboard)
+  * [Dashboard](../wiki/Dashboard-View)
