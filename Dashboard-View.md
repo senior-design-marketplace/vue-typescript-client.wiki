@@ -7,7 +7,8 @@ Contains the following views:
 * Invites
 * Inbox
 
-![](https://i.imgur.com/d85HfYm.png)  
+![](https://i.imgur.com/d85HfYm.png)
+
 # Redirecting to a Specific Tab
 If you want to redirect the user to a specific tab using the [router](../wiki/Router), you need to include a url parameter with the router push. For example, if you want to link directly to the inbox tab within the dashboard, you would use the path `/dashboard/inbox`.  
 
