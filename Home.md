@@ -5,8 +5,8 @@
 [Router](../wiki/Router)  
 [Store](../wiki/Store)  
 [API Calls](../wiki/API-Calls)  
-Components
-* TODO
+Components  
+* TODO  
 Views
 * [Dashboard](../wiki/Dashboard-View)
   * [My Projects](../wiki/My-Projects-View)
