@@ -8,7 +8,7 @@
 * Components
   * TODO
 * Views
-  * TODO
+  * [Dashboard](../wiki/Dashboard-View)
 ## Workflow, Continuous Integration, and Deployment
 ### Running locally
 1. `git clone` the repo locally.
