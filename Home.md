@@ -1,18 +1,18 @@
 # Welcome to the Marqetplace Vue Frontend Wiki!
 ![](https://github.com/senior-design-marketplace/vue-typescript-client/blob/master/public/assets/header.jpg)
-## Pages
-* [Home](../wiki)
-* [Router](../wiki/Router)
-* [Store](../wiki/Store)
-* [API Calls](../wiki/API-Calls)
-* Components
-  * TODO
-* Views
-  * [Dashboard](../wiki/Dashboard-View)
-    * [My Projects](../wiki/My-Projects-View)
-    * [Applications](../wiki/Applications-View)
-    * [Invites](../wiki/Invites-View)
-    * [Inbox](../wiki/Inbox-View)
+## Pages  
+[Home](../wiki)  
+[Router](../wiki/Router)  
+[Store](../wiki/Store)  
+[API Calls](../wiki/API-Calls)  
+Components
+* TODO
+Views
+* [Dashboard](../wiki/Dashboard-View)
+  * [My Projects](../wiki/My-Projects-View)
+  * [Applications](../wiki/Applications-View)
+  * [Invites](../wiki/Invites-View)
+  * [Inbox](../wiki/Inbox-View)
 ## Workflow, Continuous Integration, and Deployment
 ### Running locally
 1. `git clone` the repo locally.
