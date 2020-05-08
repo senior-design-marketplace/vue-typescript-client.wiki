@@ -7,7 +7,8 @@
 [API Calls](../wiki/API-Calls)  
 Components  
 * TODO  
-Views
+
+Views  
 * [404](../wiki/404-View)
 * [About](../wiki/About-View)
 * [Dashboard](../wiki/Dashboard-View)
@@ -15,6 +16,7 @@ Views
   * [Applications](../wiki/Applications-View)
   * [Invites](../wiki/Invites-View)
   * [Inbox](../wiki/Inbox-View)
+
 ## Workflow, Continuous Integration, and Deployment
 ### Running locally
 1. `git clone` the repo locally.
