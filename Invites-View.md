@@ -1,4 +1,6 @@
 # --INCOMPLETE--
+Currently unfinished, but should be easy to implement by making similar components to [Apps For Approval](../wiki/Apps-For-Approval-Component) and [My Applications](../wiki/My-Applications-Component).
+
 # Basics
 The [invites](../blob/master/src/views/Invites.vue) view provides a place for users to view their invites that they send or receive.
 
