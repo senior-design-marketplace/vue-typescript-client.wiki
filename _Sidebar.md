@@ -1,12 +1,13 @@
 ## Pages  
+### General
 [Home](../wiki)  
 [Router](../wiki/Router)  
 [Store](../wiki/Store)  
 [API Calls](../wiki/API-Calls)  
-Components  
+### Components  
 * TODO  
 
-Views  
+### Views  
 * [404](../wiki/404-View)
 * [About](../wiki/About-View)
 * [Dashboard](../wiki/Dashboard-View)
